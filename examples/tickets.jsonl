@@ -1,0 +1,4 @@
+{"ticket": "Me cobraron dos veces la suscripcion de noviembre, factura INV-2041. Quiero el reembolso ya.", "category": "billing", "priority": "high"}
+{"ticket": "La app se cierra sola cuando subo una foto de mas de 5MB desde Android 14.", "category": "bug", "priority": "medium"}
+{"ticket": "No puedo cambiar mi email, soy ana@example.com. Me gustaria usar otro.", "category": "account", "priority": "low"}
+{"ticket": "Estaria bueno poder exportar los reportes a PDF.", "category": "feature_request", "priority": "low"}

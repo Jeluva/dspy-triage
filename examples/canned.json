@@ -1,0 +1,10 @@
+[
+ {"category": "billing", "priority": "high", "summary": "Cobro duplicado de la suscripcion de noviembre; pide reembolso.", "identifiers": "[\"INV-2041\"]"},
+ {"reply": "Lamentamos el doble cobro. Ya derivamos la factura INV-2041 a facturacion para reembolsarte; te confirmamos en 48 hs."},
+ {"category": "bug", "priority": "medium", "summary": "La app crashea al subir fotos mayores a 5MB en Android 14.", "identifiers": "[]"},
+ {"reply": "Gracias por avisar. Reproducimos el cierre con fotos grandes en Android 14 y lo estamos corrigiendo."},
+ {"category": "account", "priority": "low", "summary": "Quiere cambiar el email de la cuenta ana@example.com.", "identifiers": "[\"ana@example.com\"]"},
+ {"reply": "Podes cambiarlo en Ajustes > Cuenta > Email; si no te aparece la opcion, avisanos y lo hacemos nosotros."},
+ {"category": "feature_request", "priority": "low", "summary": "Pide exportar reportes a PDF.", "identifiers": "[]"},
+ {"reply": "Buena idea, la anotamos en el roadmap de reportes. Gracias por sugerirla."}
+]
